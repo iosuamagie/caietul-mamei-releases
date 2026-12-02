@@ -12,3 +12,5 @@ Aplicația își caută singură versiunile noi de aici (o dată pe zi, când e 
 3. Dacă Google Play Protect spune „aplicație necunoscută”, apasă „Instalează oricum”.
 
 Actualizările păstrează toate rețetele.
+
+[Confidențialitate](PRIVACY.md)
